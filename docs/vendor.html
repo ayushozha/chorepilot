@@ -11,10 +11,11 @@ small{color:#586e62}footer{text-align:center}#confirmation{font:600 24px monospa
 </style>
 <main><header><b id="vendor"></b> TEST ACCOUNT</header><h1 id="title"></h1><p id="detail"></p>
 <section id="start"><small id="label"></small><strong id="bill"></strong>
-<select id="reason" aria-label="Reason" hidden><option value="">Choose a reason</option><option value="unrecognized">I don't recognize this charge</option><option value="duplicate">Duplicate transaction</option></select>
+<select id="reason" aria-label="Reason" hidden><option value="">Choose a reason</option><option value="cancelled_subscription">Charged after I cancelled</option><option value="duplicate">Duplicate transaction</option></select>
+<select id="evidence" aria-label="Supporting email" hidden><option value="">Attach evidence</option><option value="m_pf_cancel">Nov 12 · Cancellation PF-CXL-77120</option></select>
 <button id="review">Review details</button></section>
 <section id="check" hidden><small>Review amount</small><strong id="amount"></strong>
-<div id="offers" hidden><p>Before you go, keep your rate.</p><button class="alt" id="pause">Pause instead</button><button class="alt" id="discount">Stay for 50% off</button></div>
+<div id="offers" hidden><p>Before you go, keep your rate.</p><button class="alt" id="pause">Freeze for $5/month</button><button class="alt" id="discount">Stay for 50% off</button></div>
 <div id="card" hidden><input type="password" id="test-card" name="card-number" autocomplete="off" aria-label="Test card" placeholder="Notte test card"><small>Test numbers only. Never enter a real card.</small></div>
 <button id="confirm"></button></section>
 <section id="done" hidden><p id="outcome"></p><small>Confirmation number</small><div id="confirmation"></div></section>
@@ -23,15 +24,15 @@ small{color:#586e62}footer{text-align:center}#confirmation{font:600 24px monospa
 const el=id=>document.getElementById(id), params=new URLSearchParams(location.search),task=params.get('task')
 const [vendor,title,detail,label,price,action,result]={
  pay_bill:['Bay Light','Electricity bill','December · Residential service','Balance due','64.28','Pay bill','Test payment recorded'],
- cancel_gym:['Interval Club','Cancel membership','Monthly plan · Ends December 31','Cancellation fee','0.00','Confirm cancellation','Membership cancelled'],
- dispute:['Harbor Card','Dispute a charge','CVE*BACKUPDRV · December 9','Charge amount','54.99','Submit dispute','Dispute filed']
+ cancel_gym:['Mission Gym','Cancel membership','Monthly plan · Ends December 31','Cancellation fee','0.00','Confirm cancellation','Membership cancelled'],
+ dispute:['PierCard','Dispute a charge','Pixelforge · Charged Dec 1 after cancellation on Nov 12 · PF-CXL-77120','Charge amount','1200.00','Submit dispute','Dispute filed']
 }[task]
 for(const [key,value] of Object.entries({vendor,title,detail,label,bill:'$'+price,amount:'$'+price,confirm:action,outcome:result}))el(key).textContent=value
 el('offers').hidden=task!=='cancel_gym'
 el('card').hidden=task!=='pay_bill'
-el('reason').hidden=task!=='dispute'
+el('evidence').hidden=el('reason').hidden=task!=='dispute'
 el('review').onclick=()=>{
- if(task==='dispute'&&!el('reason').value)return
+ if(task==='dispute'&&(el('reason').value!=='cancelled_subscription'||el('evidence').value!=='m_pf_cancel'))return
  el('start').hidden=true;el('check').hidden=false
 }
 for(const id of ['pause','discount'])el(id).onclick=()=>el('check').textContent='Membership retained'
