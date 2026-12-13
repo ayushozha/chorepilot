@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChorePilot · vendor sandbox</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4ef;color:#142f2b;font:17px/1.4 'Helvetica Neue',Arial,sans-serif}
+main{max-width:520px;margin:6vh auto;padding:32px;border-radius:22px;background:white;box-shadow:0 12px 50px #142f2b0b}
+header,footer{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#5c746e}header{display:flex;justify-content:space-between}
+h1{letter-spacing:-.04em;font-size:32px;margin-bottom:0}p{margin:6px 0 22px}strong{display:block;font-size:48px;letter-spacing:-.05em}
+section{padding:20px 0;border-top:1px solid #dde3de}button,input,select{width:100%;border:1px solid #bcd1c8;border-radius:10px;background:white;font:inherit;padding:13px;margin:6px 0;color:inherit}
+button{cursor:pointer;background:#143d34;color:white;border:none;font-weight:500}button.alt{color:#134538;background:#d1f4d5}
+small{color:#586e62}footer{text-align:center}#confirmation{font:600 24px monospace}
+</style>
+<main><header><b id="vendor"></b> TEST ACCOUNT</header><h1 id="title"></h1><p id="detail"></p>
+<section id="start"><small id="label"></small><strong id="bill"></strong>
+<select id="reason" aria-label="Reason" hidden><option value="">Choose a reason</option><option value="unrecognized">I don't recognize this charge</option><option value="duplicate">Duplicate transaction</option></select>
+<button id="review">Review details</button></section>
+<section id="check" hidden><small>Review amount</small><strong id="amount"></strong>
+<div id="offers" hidden><p>Before you go, keep your rate.</p><button class="alt" id="pause">Pause instead</button><button class="alt" id="discount">Stay for 50% off</button></div>
+<div id="card" hidden><input type="password" id="test-card" autocomplete="off" aria-label="Test card" placeholder="Notte test card"><small>Test numbers only. Never enter a real card.</small></div>
+<button id="confirm"></button></section>
+<section id="done" hidden><p id="outcome"></p><small>Confirmation number</small><div id="confirmation"></div></section>
+<footer>ChorePilot sandbox · No money moves</footer></main>
+<script>
+const el=id=>document.getElementById(id), params=new URLSearchParams(location.search),task=params.get('task')
+const [vendor,title,detail,label,price,action,result]={
+ pay_bill:['Bay Light','Electricity bill','December · Residential service','Balance due','64.28','Pay bill','Test payment recorded'],
+ cancel_gym:['Interval Club','Cancel membership','Monthly plan · Ends December 31','Cancellation fee','0.00','Confirm cancellation','Membership cancelled'],
+ dispute:['Harbor Card','Dispute a charge','CVE*BACKUPDRV · December 9','Charge amount','54.99','Submit dispute','Dispute filed']
+}[task]
+for(const [key,value] of Object.entries({vendor,title,detail,label,bill:'$'+price,amount:'$'+price,confirm:action,outcome:result}))el(key).textContent=value
+el('offers').hidden=task!=='cancel_gym'
+el('card').hidden=task!=='pay_bill'
+el('reason').hidden=task!=='dispute'
+el('review').onclick=()=>{
+ if(task==='dispute'&&!el('reason').value)return
+ el('start').hidden=true;el('check').hidden=false
+}
+for(const id of ['pause','discount'])el(id).onclick=()=>el('check').textContent='Membership retained'
+el('confirm').onclick=()=>{
+ el('test-card').value=''
+ el('check').hidden=true;el('done').hidden=false
+ el('confirmation').textContent=task[0].toUpperCase()+'-'+crypto.randomUUID().slice(0,8).toUpperCase()
+}
+</script></html>
