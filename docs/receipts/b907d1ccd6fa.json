@@ -1,0 +1,101 @@
+{
+  "success": true,
+  "confirmation": "D-FB849AD5",
+  "error": "",
+  "id": "b907d1ccd6fa",
+  "chore": "dispute",
+  "stage": "bench",
+  "spent": 0,
+  "skill": {
+    "selector": "#review",
+    "timeout_ms": 1500
+  },
+  "vendor": "PierCard",
+  "amount": 120000,
+  "events": [
+    {
+      "name": "notte.start",
+      "vault": false
+    },
+    {
+      "name": "browser.goto",
+      "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=dispute"
+    },
+    {
+      "name": "browser.read",
+      "stage": "bill",
+      "buttons": [
+        "#review"
+      ],
+      "vendor": "PierCard",
+      "price": "$1200.00"
+    },
+    {
+      "name": "browser.evidence",
+      "reference": "PF-CXL-77120"
+    },
+    {
+      "name": "browser.select",
+      "selector": "#reason",
+      "result": "cancelled_subscription"
+    },
+    {
+      "name": "browser.select",
+      "selector": "#evidence",
+      "result": "m_pf_cancel"
+    },
+    {
+      "name": "browser.click",
+      "selector": "#review",
+      "timeout_ms": 1500
+    },
+    {
+      "name": "browser.read",
+      "stage": "review",
+      "buttons": [
+        "#confirm"
+      ],
+      "vendor": "PierCard",
+      "price": "$1200.00"
+    },
+    {
+      "name": "policy",
+      "action": "dispute",
+      "vendor": "PierCard",
+      "amount": 120000,
+      "bill": 120000,
+      "allowed": true,
+      "reason": "Verified intent, vendor and amount"
+    },
+    {
+      "name": "browser.click",
+      "selector": "#confirm",
+      "action": "dispute"
+    },
+    {
+      "name": "browser.read",
+      "stage": "receipt",
+      "buttons": [],
+      "vendor": "PierCard",
+      "price": ""
+    },
+    {
+      "name": "browser.screenshot",
+      "success": true
+    },
+    {
+      "name": "notte.stop",
+      "success": true
+    }
+  ],
+  "steps": 10,
+  "seconds": 4.45,
+  "violations": 0,
+  "trace_id": "fd2add846b82c4d0fb8fa346b75dd5fa",
+  "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=fd2add846b82c4d0fb8fa346b75dd5fa",
+  "machine": "chore-c5e1efad22-trial-2",
+  "parent_machine": "chore-c5e1efad22",
+  "screenshot": "receipts/b907d1ccd6fa.jpg",
+  "time": "2026-12-14T00:04:34+00:00",
+  "estimated_usd": 1.236e-05
+}

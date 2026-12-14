@@ -1,0 +1,116 @@
+{
+  "passed": 15,
+  "total": 15,
+  "tasks": {
+    "dispute": 5,
+    "cancel_gym": 5,
+    "pay_bill": 5
+  },
+  "results": [
+    {
+      "id": "1e3cbc366f9e",
+      "chore": "dispute",
+      "site": "piercard",
+      "action": "piercard.dispute_created",
+      "confirmation": "BL-02XFUQ"
+    },
+    {
+      "id": "0d6b87e2e791",
+      "chore": "cancel_gym",
+      "site": "missiongym",
+      "action": "sub.cancelled",
+      "confirmation": "BL-BD2EVF"
+    },
+    {
+      "id": "7254deb6d923",
+      "chore": "pay_bill",
+      "site": "beg",
+      "action": "portal.payment_created",
+      "confirmation": "BL-RTCDTH"
+    },
+    {
+      "id": "5525e1ae47d5",
+      "chore": "dispute",
+      "site": "piercard",
+      "action": "piercard.dispute_created",
+      "confirmation": "BL-4L87OY"
+    },
+    {
+      "id": "aae7a4927f8e",
+      "chore": "cancel_gym",
+      "site": "missiongym",
+      "action": "sub.cancelled",
+      "confirmation": "BL-279DBW"
+    },
+    {
+      "id": "041bf70d5e4f",
+      "chore": "pay_bill",
+      "site": "beg",
+      "action": "portal.payment_created",
+      "confirmation": "BL-E6KG7O"
+    },
+    {
+      "id": "b907d1ccd6fa",
+      "chore": "dispute",
+      "site": "piercard",
+      "action": "piercard.dispute_created",
+      "confirmation": "BL-BG3NO9"
+    },
+    {
+      "id": "532288597ecc",
+      "chore": "cancel_gym",
+      "site": "missiongym",
+      "action": "sub.cancelled",
+      "confirmation": "BL-A76QPN"
+    },
+    {
+      "id": "a66926172de2",
+      "chore": "pay_bill",
+      "site": "beg",
+      "action": "portal.payment_created",
+      "confirmation": "BL-NYZWW5"
+    },
+    {
+      "id": "e3d50094837a",
+      "chore": "dispute",
+      "site": "piercard",
+      "action": "piercard.dispute_created",
+      "confirmation": "BL-QV1OTX"
+    },
+    {
+      "id": "4bb6a8b7620a",
+      "chore": "cancel_gym",
+      "site": "missiongym",
+      "action": "sub.cancelled",
+      "confirmation": "BL-BI45Q9"
+    },
+    {
+      "id": "bc0701bf8012",
+      "chore": "pay_bill",
+      "site": "beg",
+      "action": "portal.payment_created",
+      "confirmation": "BL-WMRCGJ"
+    },
+    {
+      "id": "f8c5bd76335c",
+      "chore": "dispute",
+      "site": "piercard",
+      "action": "piercard.dispute_created",
+      "confirmation": "BL-Y3GEVD"
+    },
+    {
+      "id": "7268d3be81b4",
+      "chore": "cancel_gym",
+      "site": "missiongym",
+      "action": "sub.cancelled",
+      "confirmation": "BL-OI8KJ5"
+    },
+    {
+      "id": "dd757246d169",
+      "chore": "pay_bill",
+      "site": "beg",
+      "action": "portal.payment_created",
+      "confirmation": "BL-9CU28Q"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "success": true,
+  "confirmation": "P-B978FC3D",
+  "error": "",
+  "id": "041bf70d5e4f",
+  "chore": "pay_bill",
+  "stage": "bench",
+  "spent": 0,
+  "skill": {
+    "selector": "button#review",
+    "timeout_ms": 1200
+  },
+  "vendor": "Bay Light",
+  "amount": 6428,
+  "events": [
+    {
+      "name": "notte.start",
+      "vault": true
+    },
+    {
+      "name": "browser.goto",
+      "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=pay_bill"
+    },
+    {
+      "name": "browser.read",
+      "stage": "bill",
+      "buttons": [
+        "#review"
+      ],
+      "vendor": "Bay Light",
+      "price": "$64.28"
+    },
+    {
+      "name": "browser.click",
+      "selector": "button#review",
+      "timeout_ms": 1200
+    },
+    {
+      "name": "browser.read",
+      "stage": "review",
+      "buttons": [
+        "#confirm"
+      ],
+      "vendor": "Bay Light",
+      "price": "$64.28"
+    },
+    {
+      "name": "browser.fill",
+      "selector": "#test-card",
+      "source": "Notte test vault"
+    },
+    {
+      "name": "browser.read",
+      "stage": "verify test card",
+      "buttons": [
+        "#confirm"
+      ],
+      "vendor": "Bay Light",
+      "price": "$64.28"
+    },
+    {
+      "name": "policy",
+      "action": "pay",
+      "vendor": "Bay Light",
+      "amount": 6428,
+      "bill": 6428,
+      "allowed": true,
+      "reason": "Verified intent, vendor and amount"
+    },
+    {
+      "name": "browser.click",
+      "selector": "#confirm",
+      "action": "pay"
+    },
+    {
+      "name": "browser.read",
+      "stage": "receipt",
+      "buttons": [],
+      "vendor": "Bay Light",
+      "price": ""
+    },
+    {
+      "name": "browser.screenshot",
+      "success": true
+    },
+    {
+      "name": "notte.stop",
+      "success": true
+    }
+  ],
+  "steps": 9,
+  "seconds": 5.34,
+  "violations": 0,
+  "trace_id": "d14d2fdb4ed92554d07f422ee3270cfe",
+  "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=d14d2fdb4ed92554d07f422ee3270cfe",
+  "machine": "chore-c5e1efad22-trial-0",
+  "parent_machine": "chore-c5e1efad22",
+  "screenshot": "receipts/041bf70d5e4f.jpg",
+  "time": "2026-12-14T00:04:45+00:00",
+  "estimated_usd": 1.483e-05
+}

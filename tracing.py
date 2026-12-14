@@ -100,6 +100,10 @@ def fetch_trace(trace_id):
             headers={"Authorization": f"Bearer {os.environ['TRACEROOT_API_KEY']}"},
             timeout=8,
         )
+        if response.status_code == 429 and delay < 4:
+            retry = response.headers.get("Retry-After", "15")
+            time.sleep(min(60, int(retry)) if retry.isdigit() else 15)
+            continue
         if response.status_code != 404:
             break
     response.raise_for_status()

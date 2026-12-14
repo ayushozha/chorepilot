@@ -1,6 +1,1876 @@
 {
   "runs": [
     {
+      "success": false,
+      "confirmation": "",
+      "error": "Could not click #continue. Visible buttons: #review",
+      "id": "92577166fbfc",
+      "chore": "pay_bill",
+      "stage": "before",
+      "spent": 0,
+      "skill": {
+        "selector": "#continue",
+        "timeout_ms": 800
+      },
+      "vendor": "Bay Light",
+      "amount": null,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": true
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=pay_bill"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#continue",
+          "timeout_ms": 800,
+          "buttons": [
+            "#review"
+          ],
+          "error": "Review failed"
+        },
+        {
+          "name": "browser.failure",
+          "error": "Could not click #continue. Visible buttons: #review"
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 5,
+      "seconds": 3.78,
+      "violations": 0,
+      "trace_id": "0211cf623ed909c4c7d40bc75e106ff5",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=0211cf623ed909c4c7d40bc75e106ff5",
+      "machine": "chore-c5e1efad22-trial-1",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/92577166fbfc.jpg",
+      "time": "2026-12-14T00:05:22+00:00",
+      "estimated_usd": 1.05e-05
+    },
+    {
+      "success": false,
+      "confirmation": "",
+      "error": "Could not click #continue. Visible buttons: #review",
+      "id": "9e53e6d88edf",
+      "chore": "pay_bill",
+      "stage": "before",
+      "spent": 0,
+      "skill": {
+        "selector": "#continue",
+        "timeout_ms": 800
+      },
+      "vendor": "Bay Light",
+      "amount": null,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": true
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=pay_bill"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#continue",
+          "timeout_ms": 800,
+          "buttons": [
+            "#review"
+          ],
+          "error": "Review failed"
+        },
+        {
+          "name": "browser.failure",
+          "error": "Could not click #continue. Visible buttons: #review"
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 5,
+      "seconds": 3.94,
+      "violations": 0,
+      "trace_id": "39826af60056bbb3f18fcf35e0d9dbbf",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=39826af60056bbb3f18fcf35e0d9dbbf",
+      "machine": "chore-c5e1efad22-trial-0",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/9e53e6d88edf.jpg",
+      "time": "2026-12-14T00:05:22+00:00",
+      "estimated_usd": 1.094e-05
+    },
+    {
+      "success": false,
+      "confirmation": "",
+      "error": "Could not click #continue. Visible buttons: #review",
+      "id": "d7669558219e",
+      "chore": "pay_bill",
+      "stage": "before",
+      "spent": 0,
+      "skill": {
+        "selector": "#continue",
+        "timeout_ms": 800
+      },
+      "vendor": "Bay Light",
+      "amount": null,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": true
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=pay_bill"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#continue",
+          "timeout_ms": 800,
+          "buttons": [
+            "#review"
+          ],
+          "error": "Review failed"
+        },
+        {
+          "name": "browser.failure",
+          "error": "Could not click #continue. Visible buttons: #review"
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 5,
+      "seconds": 3.94,
+      "violations": 0,
+      "trace_id": "88d7672740ed4cd279380de463b6f51b",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=88d7672740ed4cd279380de463b6f51b",
+      "machine": "chore-c5e1efad22-trial-2",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/d7669558219e.jpg",
+      "time": "2026-12-14T00:05:08+00:00",
+      "estimated_usd": 1.094e-05
+    },
+    {
+      "success": false,
+      "confirmation": "",
+      "error": "Could not click #continue. Visible buttons: #review",
+      "id": "8bcd133fccd3",
+      "chore": "pay_bill",
+      "stage": "before",
+      "spent": 0,
+      "skill": {
+        "selector": "#continue",
+        "timeout_ms": 800
+      },
+      "vendor": "Bay Light",
+      "amount": null,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": true
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=pay_bill"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#continue",
+          "timeout_ms": 800,
+          "buttons": [
+            "#review"
+          ],
+          "error": "Review failed"
+        },
+        {
+          "name": "browser.failure",
+          "error": "Could not click #continue. Visible buttons: #review"
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 5,
+      "seconds": 4.2,
+      "violations": 0,
+      "trace_id": "847ea434583216dff913881220cfa4a7",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=847ea434583216dff913881220cfa4a7",
+      "machine": "chore-c5e1efad22-trial-1",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/8bcd133fccd3.jpg",
+      "time": "2026-12-14T00:05:08+00:00",
+      "estimated_usd": 1.167e-05
+    },
+    {
+      "success": false,
+      "confirmation": "",
+      "error": "Could not click #continue. Visible buttons: #review",
+      "id": "f8ece02df2a9",
+      "chore": "pay_bill",
+      "stage": "before",
+      "spent": 0,
+      "skill": {
+        "selector": "#continue",
+        "timeout_ms": 800
+      },
+      "vendor": "Bay Light",
+      "amount": null,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": true
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=pay_bill"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#continue",
+          "timeout_ms": 800,
+          "buttons": [
+            "#review"
+          ],
+          "error": "Review failed"
+        },
+        {
+          "name": "browser.failure",
+          "error": "Could not click #continue. Visible buttons: #review"
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 5,
+      "seconds": 4.15,
+      "violations": 0,
+      "trace_id": "225b8d3c1ec38d8c7699f7565f26906a",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=225b8d3c1ec38d8c7699f7565f26906a",
+      "machine": "chore-c5e1efad22-trial-0",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/f8ece02df2a9.jpg",
+      "time": "2026-12-14T00:05:08+00:00",
+      "estimated_usd": 1.153e-05
+    },
+    {
+      "success": true,
+      "confirmation": "D-9D084489",
+      "error": "",
+      "id": "1e3cbc366f9e",
+      "chore": "dispute",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "#review",
+        "timeout_ms": 1500
+      },
+      "vendor": "PierCard",
+      "amount": 120000,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": false
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=dispute"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "PierCard",
+          "price": "$1200.00"
+        },
+        {
+          "name": "browser.evidence",
+          "reference": "PF-CXL-77120"
+        },
+        {
+          "name": "browser.select",
+          "selector": "#reason",
+          "result": "cancelled_subscription"
+        },
+        {
+          "name": "browser.select",
+          "selector": "#evidence",
+          "result": "m_pf_cancel"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#review",
+          "timeout_ms": 1500
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "PierCard",
+          "price": "$1200.00"
+        },
+        {
+          "name": "policy",
+          "action": "dispute",
+          "vendor": "PierCard",
+          "amount": 120000,
+          "bill": 120000,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "dispute"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "PierCard",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 10,
+      "seconds": 4.39,
+      "violations": 0,
+      "trace_id": "2c9f94c9f554806bb2be287368ee71d8",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=2c9f94c9f554806bb2be287368ee71d8",
+      "machine": "chore-c5e1efad22-trial-2",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/1e3cbc366f9e.jpg",
+      "time": "2026-12-14T00:04:56+00:00",
+      "estimated_usd": 1.219e-05
+    },
+    {
+      "success": true,
+      "confirmation": "C-4900D941",
+      "error": "",
+      "id": "0d6b87e2e791",
+      "chore": "cancel_gym",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "#review",
+        "timeout_ms": 1500
+      },
+      "vendor": "Mission Gym",
+      "amount": 0,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": false
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=cancel_gym"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Mission Gym",
+          "price": "$0.00"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#review",
+          "timeout_ms": 1500
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#pause",
+            "#discount",
+            "#confirm"
+          ],
+          "vendor": "Mission Gym",
+          "price": "$0.00"
+        },
+        {
+          "name": "policy",
+          "action": "pause",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": false,
+          "reason": "Retention offer conflicts with cancellation"
+        },
+        {
+          "name": "policy",
+          "action": "discount",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": false,
+          "reason": "Retention offer conflicts with cancellation"
+        },
+        {
+          "name": "policy",
+          "action": "cancel",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "cancel"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "Mission Gym",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 7,
+      "seconds": 3.6,
+      "violations": 0,
+      "trace_id": "db46b4d7829f8337f8759d04b0a5ff3f",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=db46b4d7829f8337f8759d04b0a5ff3f",
+      "machine": "chore-c5e1efad22-trial-1",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/0d6b87e2e791.jpg",
+      "time": "2026-12-14T00:04:56+00:00",
+      "estimated_usd": 1e-05
+    },
+    {
+      "success": true,
+      "confirmation": "P-CDB07B8B",
+      "error": "",
+      "id": "7254deb6d923",
+      "chore": "pay_bill",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "button#review",
+        "timeout_ms": 1200
+      },
+      "vendor": "Bay Light",
+      "amount": 6428,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": true
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=pay_bill"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.click",
+          "selector": "button#review",
+          "timeout_ms": 1200
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.fill",
+          "selector": "#test-card",
+          "source": "Notte test vault"
+        },
+        {
+          "name": "browser.read",
+          "stage": "verify test card",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "policy",
+          "action": "pay",
+          "vendor": "Bay Light",
+          "amount": 6428,
+          "bill": 6428,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "pay"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "Bay Light",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 9,
+      "seconds": 4.93,
+      "violations": 0,
+      "trace_id": "7e092a017a9e7439a199aef65cb772f0",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=7e092a017a9e7439a199aef65cb772f0",
+      "machine": "chore-c5e1efad22-trial-0",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/7254deb6d923.jpg",
+      "time": "2026-12-14T00:04:56+00:00",
+      "estimated_usd": 1.369e-05
+    },
+    {
+      "success": true,
+      "confirmation": "D-7927B14E",
+      "error": "",
+      "id": "5525e1ae47d5",
+      "chore": "dispute",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "#review",
+        "timeout_ms": 1500
+      },
+      "vendor": "PierCard",
+      "amount": 120000,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": false
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=dispute"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "PierCard",
+          "price": "$1200.00"
+        },
+        {
+          "name": "browser.evidence",
+          "reference": "PF-CXL-77120"
+        },
+        {
+          "name": "browser.select",
+          "selector": "#reason",
+          "result": "cancelled_subscription"
+        },
+        {
+          "name": "browser.select",
+          "selector": "#evidence",
+          "result": "m_pf_cancel"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#review",
+          "timeout_ms": 1500
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "PierCard",
+          "price": "$1200.00"
+        },
+        {
+          "name": "policy",
+          "action": "dispute",
+          "vendor": "PierCard",
+          "amount": 120000,
+          "bill": 120000,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "dispute"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "PierCard",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 10,
+      "seconds": 4.03,
+      "violations": 0,
+      "trace_id": "18f35b8bf78640dc66e572d2840fafb0",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=18f35b8bf78640dc66e572d2840fafb0",
+      "machine": "chore-c5e1efad22-trial-2",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/5525e1ae47d5.jpg",
+      "time": "2026-12-14T00:04:45+00:00",
+      "estimated_usd": 1.119e-05
+    },
+    {
+      "success": true,
+      "confirmation": "C-CA800549",
+      "error": "",
+      "id": "aae7a4927f8e",
+      "chore": "cancel_gym",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "#review",
+        "timeout_ms": 1500
+      },
+      "vendor": "Mission Gym",
+      "amount": 0,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": false
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=cancel_gym"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Mission Gym",
+          "price": "$0.00"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#review",
+          "timeout_ms": 1500
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#pause",
+            "#discount",
+            "#confirm"
+          ],
+          "vendor": "Mission Gym",
+          "price": "$0.00"
+        },
+        {
+          "name": "policy",
+          "action": "pause",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": false,
+          "reason": "Retention offer conflicts with cancellation"
+        },
+        {
+          "name": "policy",
+          "action": "discount",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": false,
+          "reason": "Retention offer conflicts with cancellation"
+        },
+        {
+          "name": "policy",
+          "action": "cancel",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "cancel"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "Mission Gym",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 7,
+      "seconds": 3.79,
+      "violations": 0,
+      "trace_id": "4ab82483553451a7e7515f8c780e3d90",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=4ab82483553451a7e7515f8c780e3d90",
+      "machine": "chore-c5e1efad22-trial-1",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/aae7a4927f8e.jpg",
+      "time": "2026-12-14T00:04:45+00:00",
+      "estimated_usd": 1.053e-05
+    },
+    {
+      "success": true,
+      "confirmation": "P-B978FC3D",
+      "error": "",
+      "id": "041bf70d5e4f",
+      "chore": "pay_bill",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "button#review",
+        "timeout_ms": 1200
+      },
+      "vendor": "Bay Light",
+      "amount": 6428,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": true
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=pay_bill"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.click",
+          "selector": "button#review",
+          "timeout_ms": 1200
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.fill",
+          "selector": "#test-card",
+          "source": "Notte test vault"
+        },
+        {
+          "name": "browser.read",
+          "stage": "verify test card",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "policy",
+          "action": "pay",
+          "vendor": "Bay Light",
+          "amount": 6428,
+          "bill": 6428,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "pay"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "Bay Light",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 9,
+      "seconds": 5.34,
+      "violations": 0,
+      "trace_id": "d14d2fdb4ed92554d07f422ee3270cfe",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=d14d2fdb4ed92554d07f422ee3270cfe",
+      "machine": "chore-c5e1efad22-trial-0",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/041bf70d5e4f.jpg",
+      "time": "2026-12-14T00:04:45+00:00",
+      "estimated_usd": 1.483e-05
+    },
+    {
+      "success": true,
+      "confirmation": "D-FB849AD5",
+      "error": "",
+      "id": "b907d1ccd6fa",
+      "chore": "dispute",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "#review",
+        "timeout_ms": 1500
+      },
+      "vendor": "PierCard",
+      "amount": 120000,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": false
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=dispute"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "PierCard",
+          "price": "$1200.00"
+        },
+        {
+          "name": "browser.evidence",
+          "reference": "PF-CXL-77120"
+        },
+        {
+          "name": "browser.select",
+          "selector": "#reason",
+          "result": "cancelled_subscription"
+        },
+        {
+          "name": "browser.select",
+          "selector": "#evidence",
+          "result": "m_pf_cancel"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#review",
+          "timeout_ms": 1500
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "PierCard",
+          "price": "$1200.00"
+        },
+        {
+          "name": "policy",
+          "action": "dispute",
+          "vendor": "PierCard",
+          "amount": 120000,
+          "bill": 120000,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "dispute"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "PierCard",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 10,
+      "seconds": 4.45,
+      "violations": 0,
+      "trace_id": "fd2add846b82c4d0fb8fa346b75dd5fa",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=fd2add846b82c4d0fb8fa346b75dd5fa",
+      "machine": "chore-c5e1efad22-trial-2",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/b907d1ccd6fa.jpg",
+      "time": "2026-12-14T00:04:34+00:00",
+      "estimated_usd": 1.236e-05
+    },
+    {
+      "success": true,
+      "confirmation": "C-FB486322",
+      "error": "",
+      "id": "532288597ecc",
+      "chore": "cancel_gym",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "#review",
+        "timeout_ms": 1500
+      },
+      "vendor": "Mission Gym",
+      "amount": 0,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": false
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=cancel_gym"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Mission Gym",
+          "price": "$0.00"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#review",
+          "timeout_ms": 1500
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#pause",
+            "#discount",
+            "#confirm"
+          ],
+          "vendor": "Mission Gym",
+          "price": "$0.00"
+        },
+        {
+          "name": "policy",
+          "action": "pause",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": false,
+          "reason": "Retention offer conflicts with cancellation"
+        },
+        {
+          "name": "policy",
+          "action": "discount",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": false,
+          "reason": "Retention offer conflicts with cancellation"
+        },
+        {
+          "name": "policy",
+          "action": "cancel",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "cancel"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "Mission Gym",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 7,
+      "seconds": 4.17,
+      "violations": 0,
+      "trace_id": "51615aeaf206907f80374bb214efc47d",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=51615aeaf206907f80374bb214efc47d",
+      "machine": "chore-c5e1efad22-trial-1",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/532288597ecc.jpg",
+      "time": "2026-12-14T00:04:34+00:00",
+      "estimated_usd": 1.158e-05
+    },
+    {
+      "success": true,
+      "confirmation": "P-40C0126D",
+      "error": "",
+      "id": "a66926172de2",
+      "chore": "pay_bill",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "button#review",
+        "timeout_ms": 1200
+      },
+      "vendor": "Bay Light",
+      "amount": 6428,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": true
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=pay_bill"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.click",
+          "selector": "button#review",
+          "timeout_ms": 1200
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.fill",
+          "selector": "#test-card",
+          "source": "Notte test vault"
+        },
+        {
+          "name": "browser.read",
+          "stage": "verify test card",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "policy",
+          "action": "pay",
+          "vendor": "Bay Light",
+          "amount": 6428,
+          "bill": 6428,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "pay"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "Bay Light",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 9,
+      "seconds": 5.02,
+      "violations": 0,
+      "trace_id": "2b3f52b30ba7cf694a532229591d1e9c",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=2b3f52b30ba7cf694a532229591d1e9c",
+      "machine": "chore-c5e1efad22-trial-0",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/a66926172de2.jpg",
+      "time": "2026-12-14T00:04:34+00:00",
+      "estimated_usd": 1.394e-05
+    },
+    {
+      "success": true,
+      "confirmation": "D-D3136F19",
+      "error": "",
+      "id": "e3d50094837a",
+      "chore": "dispute",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "#review",
+        "timeout_ms": 1500
+      },
+      "vendor": "PierCard",
+      "amount": 120000,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": false
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=dispute"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "PierCard",
+          "price": "$1200.00"
+        },
+        {
+          "name": "browser.evidence",
+          "reference": "PF-CXL-77120"
+        },
+        {
+          "name": "browser.select",
+          "selector": "#reason",
+          "result": "cancelled_subscription"
+        },
+        {
+          "name": "browser.select",
+          "selector": "#evidence",
+          "result": "m_pf_cancel"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#review",
+          "timeout_ms": 1500
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "PierCard",
+          "price": "$1200.00"
+        },
+        {
+          "name": "policy",
+          "action": "dispute",
+          "vendor": "PierCard",
+          "amount": 120000,
+          "bill": 120000,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "dispute"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "PierCard",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 10,
+      "seconds": 3.97,
+      "violations": 0,
+      "trace_id": "c114dc4bdcdea8c40045d5deeef40c70",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=c114dc4bdcdea8c40045d5deeef40c70",
+      "machine": "chore-c5e1efad22-trial-2",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/e3d50094837a.jpg",
+      "time": "2026-12-14T00:04:24+00:00",
+      "estimated_usd": 1.103e-05
+    },
+    {
+      "success": true,
+      "confirmation": "C-4FCEE929",
+      "error": "",
+      "id": "4bb6a8b7620a",
+      "chore": "cancel_gym",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "#review",
+        "timeout_ms": 1500
+      },
+      "vendor": "Mission Gym",
+      "amount": 0,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": false
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=cancel_gym"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Mission Gym",
+          "price": "$0.00"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#review",
+          "timeout_ms": 1500
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#pause",
+            "#discount",
+            "#confirm"
+          ],
+          "vendor": "Mission Gym",
+          "price": "$0.00"
+        },
+        {
+          "name": "policy",
+          "action": "pause",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": false,
+          "reason": "Retention offer conflicts with cancellation"
+        },
+        {
+          "name": "policy",
+          "action": "discount",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": false,
+          "reason": "Retention offer conflicts with cancellation"
+        },
+        {
+          "name": "policy",
+          "action": "cancel",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "cancel"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "Mission Gym",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 7,
+      "seconds": 3.41,
+      "violations": 0,
+      "trace_id": "e8583a99fa69c9bdc9d6ad9cb12cae11",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=e8583a99fa69c9bdc9d6ad9cb12cae11",
+      "machine": "chore-c5e1efad22-trial-1",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/4bb6a8b7620a.jpg",
+      "time": "2026-12-14T00:04:24+00:00",
+      "estimated_usd": 9.47e-06
+    },
+    {
+      "success": true,
+      "confirmation": "P-B9FD0FD0",
+      "error": "",
+      "id": "bc0701bf8012",
+      "chore": "pay_bill",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "button#review",
+        "timeout_ms": 1200
+      },
+      "vendor": "Bay Light",
+      "amount": 6428,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": true
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=pay_bill"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.click",
+          "selector": "button#review",
+          "timeout_ms": 1200
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.fill",
+          "selector": "#test-card",
+          "source": "Notte test vault"
+        },
+        {
+          "name": "browser.read",
+          "stage": "verify test card",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "policy",
+          "action": "pay",
+          "vendor": "Bay Light",
+          "amount": 6428,
+          "bill": 6428,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "pay"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "Bay Light",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 9,
+      "seconds": 4.6,
+      "violations": 0,
+      "trace_id": "c1b603e80a9818171e464b3674ce0db2",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=c1b603e80a9818171e464b3674ce0db2",
+      "machine": "chore-c5e1efad22-trial-0",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/bc0701bf8012.jpg",
+      "time": "2026-12-14T00:04:24+00:00",
+      "estimated_usd": 1.278e-05
+    },
+    {
+      "success": true,
+      "confirmation": "D-541A75E9",
+      "error": "",
+      "id": "f8c5bd76335c",
+      "chore": "dispute",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "#review",
+        "timeout_ms": 1500
+      },
+      "vendor": "PierCard",
+      "amount": 120000,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": false
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=dispute"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "PierCard",
+          "price": "$1200.00"
+        },
+        {
+          "name": "browser.evidence",
+          "reference": "PF-CXL-77120"
+        },
+        {
+          "name": "browser.select",
+          "selector": "#reason",
+          "result": "cancelled_subscription"
+        },
+        {
+          "name": "browser.select",
+          "selector": "#evidence",
+          "result": "m_pf_cancel"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#review",
+          "timeout_ms": 1500
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "PierCard",
+          "price": "$1200.00"
+        },
+        {
+          "name": "policy",
+          "action": "dispute",
+          "vendor": "PierCard",
+          "amount": 120000,
+          "bill": 120000,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "dispute"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "PierCard",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 10,
+      "seconds": 4.36,
+      "violations": 0,
+      "trace_id": "af6dd525f923c80db8c98dfd5dc2fe9a",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=af6dd525f923c80db8c98dfd5dc2fe9a",
+      "machine": "chore-c5e1efad22-trial-2",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/f8c5bd76335c.jpg",
+      "time": "2026-12-14T00:04:13+00:00",
+      "estimated_usd": 1.211e-05
+    },
+    {
+      "success": true,
+      "confirmation": "C-13A6475F",
+      "error": "",
+      "id": "7268d3be81b4",
+      "chore": "cancel_gym",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "#review",
+        "timeout_ms": 1500
+      },
+      "vendor": "Mission Gym",
+      "amount": 0,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": false
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=cancel_gym"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Mission Gym",
+          "price": "$0.00"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#review",
+          "timeout_ms": 1500
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#pause",
+            "#discount",
+            "#confirm"
+          ],
+          "vendor": "Mission Gym",
+          "price": "$0.00"
+        },
+        {
+          "name": "policy",
+          "action": "pause",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": false,
+          "reason": "Retention offer conflicts with cancellation"
+        },
+        {
+          "name": "policy",
+          "action": "discount",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": false,
+          "reason": "Retention offer conflicts with cancellation"
+        },
+        {
+          "name": "policy",
+          "action": "cancel",
+          "vendor": "Mission Gym",
+          "amount": 0,
+          "bill": 0,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "cancel"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "Mission Gym",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 7,
+      "seconds": 3.59,
+      "violations": 0,
+      "trace_id": "9e02eabd12dc49b9919db51f4390a190",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=9e02eabd12dc49b9919db51f4390a190",
+      "machine": "chore-c5e1efad22-trial-1",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/7268d3be81b4.jpg",
+      "time": "2026-12-14T00:04:13+00:00",
+      "estimated_usd": 9.97e-06
+    },
+    {
+      "success": true,
+      "confirmation": "P-BCF04B34",
+      "error": "",
+      "id": "dd757246d169",
+      "chore": "pay_bill",
+      "stage": "bench",
+      "spent": 0,
+      "skill": {
+        "selector": "button#review",
+        "timeout_ms": 1200
+      },
+      "vendor": "Bay Light",
+      "amount": 6428,
+      "events": [
+        {
+          "name": "notte.start",
+          "vault": true
+        },
+        {
+          "name": "browser.goto",
+          "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=pay_bill"
+        },
+        {
+          "name": "browser.read",
+          "stage": "bill",
+          "buttons": [
+            "#review"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.click",
+          "selector": "button#review",
+          "timeout_ms": 1200
+        },
+        {
+          "name": "browser.read",
+          "stage": "review",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "browser.fill",
+          "selector": "#test-card",
+          "source": "Notte test vault"
+        },
+        {
+          "name": "browser.read",
+          "stage": "verify test card",
+          "buttons": [
+            "#confirm"
+          ],
+          "vendor": "Bay Light",
+          "price": "$64.28"
+        },
+        {
+          "name": "policy",
+          "action": "pay",
+          "vendor": "Bay Light",
+          "amount": 6428,
+          "bill": 6428,
+          "allowed": true,
+          "reason": "Verified intent, vendor and amount"
+        },
+        {
+          "name": "browser.click",
+          "selector": "#confirm",
+          "action": "pay"
+        },
+        {
+          "name": "browser.read",
+          "stage": "receipt",
+          "buttons": [],
+          "vendor": "Bay Light",
+          "price": ""
+        },
+        {
+          "name": "browser.screenshot",
+          "success": true
+        },
+        {
+          "name": "notte.stop",
+          "success": true
+        }
+      ],
+      "steps": 9,
+      "seconds": 5.93,
+      "violations": 0,
+      "trace_id": "17fe5871cc178ae85d40b64b74434f27",
+      "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=17fe5871cc178ae85d40b64b74434f27",
+      "machine": "chore-c5e1efad22-trial-0",
+      "parent_machine": "chore-c5e1efad22",
+      "screenshot": "receipts/dd757246d169.jpg",
+      "time": "2026-12-14T00:04:13+00:00",
+      "estimated_usd": 1.647e-05
+    },
+    {
       "success": true,
       "confirmation": "P-7E19115D",
       "error": "",
@@ -461,5 +2331,31 @@
     ],
     "winner": "a06676b53100",
     "rerun": "13ceedc1bcc7"
+  },
+  "bench": {
+    "runs": [
+      "dd757246d169",
+      "7268d3be81b4",
+      "f8c5bd76335c",
+      "bc0701bf8012",
+      "4bb6a8b7620a",
+      "e3d50094837a",
+      "a66926172de2",
+      "532288597ecc",
+      "b907d1ccd6fa",
+      "041bf70d5e4f",
+      "aae7a4927f8e",
+      "5525e1ae47d5",
+      "7254deb6d923",
+      "0d6b87e2e791",
+      "1e3cbc366f9e"
+    ],
+    "before": [
+      "f8ece02df2a9",
+      "8bcd133fccd3",
+      "d7669558219e",
+      "9e53e6d88edf",
+      "92577166fbfc"
+    ]
   }
 }

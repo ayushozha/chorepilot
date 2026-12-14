@@ -34,8 +34,44 @@ class TraceTests(unittest.TestCase):
         self.assertEqual(get.call_count, 2)
         self.assertIn("fields=full", get.call_args.args[0])
 
+    @patch("tracing.time.sleep")
+    @patch("tracing.requests.get")
+    def test_read_rate_limit(self, get, sleep):
+        get.side_effect = [Mock(status_code=429, headers={"Retry-After": "12"}), Mock(status_code=200)]
+        with patch.dict(os.environ, TRACEROOT_API_KEY="fixture"):
+            fetch_trace("b" * 32)
+        sleep.assert_any_call(12)
+        self.assertEqual(get.call_count, 2)
+
     @patch("tracing.requests.get")
     def test_invalid_trace_id_never_sent(self, get):
         with self.assertRaises(ValueError):
             fetch_trace("../bad-id")
         get.assert_not_called()
+
+
+class VerificationTests(unittest.TestCase):
+    @patch("verify_traces.fetch_trace")
+    def test_verify_events_and_tampering(self, fetch):
+        from verify_traces import check_run
+
+        run = dict(id="abc", chore="pay_bill", trace_id="1" * 32, trace="test", success=False,
+                   steps=1, seconds=2, error="stop", events=[dict(name="policy", allowed=False)])
+        fetch.return_value = dict(
+            trace_url="test", session_id="abc", name="chore.pay_bill",
+            output='{"success":false,"steps":1,"seconds":2,"error":"stop"}',
+            spans=[dict(parent_span_id=None),
+                   dict(parent_span_id="root", name="policy", input='{"allowed":false}', output=None)])
+        self.assertEqual(check_run(run), 2)
+        run["events"][0]["allowed"] = True
+        with self.assertRaisesRegex(ValueError, "Audit events differ"):
+            check_run(run)
+
+    @patch("verify_traces.fetch_trace")
+    def test_verify_excludes_other_projects(self, fetch):
+        from verify_traces import verify
+
+        data = {"runs": [{"trace": "https://example.org/projects/other/traces?traceId=123"}]}
+        with self.assertRaisesRegex(ValueError, "No receipts"):
+            verify(data, "mine")
+        fetch.assert_not_called()
