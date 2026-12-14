@@ -1,0 +1,65 @@
+{
+  "success": false,
+  "confirmation": "",
+  "error": "Could not click #continue. Visible buttons: #review",
+  "id": "2d522525a817",
+  "chore": "pay_bill",
+  "stage": "baseline",
+  "spent": 0,
+  "skill": {
+    "selector": "#continue",
+    "timeout_ms": 800
+  },
+  "vendor": "Bay Light",
+  "amount": null,
+  "events": [
+    {
+      "name": "notte.start",
+      "vault": true
+    },
+    {
+      "name": "browser.goto",
+      "url": "https://ayushozha.github.io/chorepilot/vendor.html?task=pay_bill"
+    },
+    {
+      "name": "browser.read",
+      "stage": "bill",
+      "buttons": [
+        "#review"
+      ],
+      "vendor": "Bay Light",
+      "price": "$64.28"
+    },
+    {
+      "name": "browser.click",
+      "selector": "#continue",
+      "timeout_ms": 800,
+      "buttons": [
+        "#review"
+      ],
+      "error": "Review failed"
+    },
+    {
+      "name": "browser.failure",
+      "error": "Could not click #continue. Visible buttons: #review"
+    },
+    {
+      "name": "browser.screenshot",
+      "success": true
+    },
+    {
+      "name": "notte.stop",
+      "success": true
+    }
+  ],
+  "steps": 5,
+  "seconds": 3.97,
+  "violations": 0,
+  "trace_id": "9a5151076312ed8164cbdce62aa3f192",
+  "trace": "https://app.traceroot.ai/projects/7edca808-aa2f-4c08-87b2-52dd2e312439/traces?traceId=9a5151076312ed8164cbdce62aa3f192",
+  "machine": "chore-e634a2192e",
+  "parent_machine": null,
+  "screenshot": "receipts/2d522525a817.jpg",
+  "time": "2026-12-13T23:56:14+00:00",
+  "estimated_usd": 1.103e-05
+}

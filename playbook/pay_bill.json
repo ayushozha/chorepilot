@@ -1,0 +1,4 @@
+{
+  "selector": "button#review",
+  "timeout_ms": 1200
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChorePilot · Run history</title>
+<style>
+:root{--ink:#102621;--paper:#f6f7f1;--mint:#b7f8cc;--gray:#5e6d66;--line:#dce3da;--pass:#126540;--fail:#963b20}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:15px/1.48 "Helvetica Neue",Arial,sans-serif;color:var(--ink)}
+a{color:inherit;text-underline-offset:4px}button,select{font:inherit;color:inherit;cursor:pointer}button{border:0;background:none;padding:0;text-align:left}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #da6a12;outline-offset:3px}
+main,nav,footer{width:min(1160px,92%);margin:auto}nav,header,.between,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav{padding:22px 0}.brand{font-weight:700;display:flex;align-items:center;gap:10px;letter-spacing:-1px;font-size:24px}
+nav a,footer{font-size:14px}nav span{display:flex;gap:22px;align-items:center}svg{display:block}
+header{padding:36px 40px;background:var(--ink);color:white;border-radius:22px;position:relative;overflow:hidden;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,5vw,63px);letter-spacing:-.055em;line-height:1.1;font-weight:500;margin:12px 0}h2{font-size:23px;letter-spacing:-.8px;font-weight:550}h3{font-size:17px;font-weight:550}header p{color:#c8d9d1;font-size:16px}
+.eyebrow,code,.badge,.micro{font:12px/1.4 "SFMono-Regular",Consolas,monospace}.eyebrow{text-transform:uppercase;letter-spacing:.09em}header .eyebrow,header strong{color:var(--mint)}header strong{font-weight:500}
+.stat{background:#203e34;border-radius:15px;padding:19px 25px;min-width:225px}.stat b{font-size:41px;letter-spacing:-.045em;font-weight:500}.stat p{font-size:14px}
+.grid{display:grid;grid-template-columns:1.23fr 1fr;gap:18px;margin:18px auto}
+article,section,dialog{padding:24px;border:1px solid var(--line);background:#fff;border-radius:18px;min-width:0}
+article p,.muted,small,footer{color:var(--gray)}article p{margin:6px 0 17px}.badge{border-radius:30px;padding:4px 9px;white-space:nowrap;font-size:11px;background:#e4f7ea;color:var(--pass)}.fail{color:var(--fail);background:#fff0e9}
+.row{border-top:1px solid var(--line);padding:13px 0;width:100%}button.row:hover,.trial:hover{background:var(--paper)}
+.trial{display:grid;grid-template-columns:1fr .5fr .5fr 80px;gap:6px;align-items:center;border-top:1px solid var(--line);padding:15px 10px;width:100%;font-size:14px}
+.trial code{font-size:14px}.trial .badge{text-align:center}.best,.best:hover{background:#e8f9ed}.best code{font-weight:bold}
+.trial small{display:block;font-size:12px}.foot{margin-top:15px;color:var(--gray);font-size:13px}.foot a{color:var(--ink)}
+.metric{font-size:19px;font-weight:500;letter-spacing:-.4px}.score{display:flex;align-items:center;gap:10px}.bars{display:flex;gap:3px}.bars i{display:block;width:11px;height:21px;background:#bef0cd;border-radius:3px}.bars .miss{background:#f3c2b0}
+select{background:white;border:1px solid var(--line);padding:7px 10px;border-radius:10px;font-size:14px}
+section .between{margin-bottom:18px;flex-wrap:wrap}.run{display:grid;grid-template-columns:minmax(130px,1fr) 1fr .8fr .8fr .9fr 80px;gap:12px;padding:14px 8px}.run small{display:block}footer{padding:25px 0 45px;flex-wrap:wrap}
+dialog{width:min(700px,95vw);max-height:90vh;color:var(--ink)}dialog::backdrop{background:#0c221d90}dialog img{width:100%;margin:15px 0;border-radius:12px}.log{display:flex;gap:16px;border-top:1px solid var(--line);padding:8px 0;overflow-wrap:anywhere}.log code{min-width:140px}.log span{font-size:14px}dialog .between{flex-wrap:wrap}dialog a{font-size:14px}.close{font-size:23px}.warn{color:var(--fail)}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.stat{min-width:auto}header{padding:26px}.run{grid-template-columns:1fr 1fr 80px}.run .secondary{display:none}}
+@media(max-width:570px){article,section,dialog{padding:16px}nav span{gap:12px}nav a{font-size:12px}.brand{font-size:20px}header{padding:20px}.stat{width:100%;display:flex;justify-content:space-between;align-items:center;padding:10px 15px}.stat b{font-size:28px}.trial{padding:12px 0;grid-template-columns:1fr 45px 65px}.trial .step{display:none}.trial code,.row{font-size:13px}.run{gap:5px;padding:12px 0;grid-template-columns:1.2fr 1fr 62px}.run code{font-size:11px}.bars i{width:7px}.log{display:block}.log code{display:block}h2{font-size:20px}footer{font-size:12px}}
+</style>
+</head>
+<body>
+<nav><div class="brand"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#102621"/><path d="M8 18l7 7 13-15M9 11h7" fill="none" stroke="#b7f8cc" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ChorePilot</div><span><a href="#history">Run history</a><a href="https://github.com/ayushozha/chorepilot">GitHub ↗</a></span></nav>
+<main><div id="content">Loading receipts…</div>
+<section id="history"><div class="between"><h2>Run history</h2><select aria-label="Filter runs" id="filter"><option value="">All runs</option><option value="pay_bill">Bill payment</option><option value="cancel_gym">Gym cancellation</option><option value="dispute">Card dispute</option><option value="failed">Failures only</option></select></div><div id="rows"></div></section>
+</main>
+<footer>Sandbox only · No money moves <span>Notte browser &nbsp; / &nbsp; smol machines &nbsp; / &nbsp; TraceRoot</span></footer>
+<dialog id="receipt"><div class="between"><h2 id="receipt-title"></h2><button class="close" aria-label="Close" onclick="this.closest('dialog').close()">×</button></div><div id="details"></div></dialog>
+<script>
+const el=id=>document.getElementById(id)
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
+const names={pay_bill:'Bill payment',cancel_gym:'Gym cancellation',dispute:'Card dispute'}
+const dollars=n=>n==null?'—':(n/100).toLocaleString('en-US',{style:'currency',currency:'USD'})
+const badge=(ok,txt)=>'<span class="badge '+(ok?'':'fail')+'">'+(txt||(ok?'Passed':'Failed'))+'</span>'
+const link=(url,title)=>url?.startsWith('https://app.traceroot.ai/')?'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+title+' ↗</a>':''
+let data,byId
+function draw(){
+ const fix=data.repair||{},base=byId[fix.baseline],after=byId[fix.rerun]
+ const list=ids=>(ids||[]).map(id=>byId[id]).filter(Boolean),tests=list(data.bench?.runs),before=list(data.bench?.before),bills=tests.filter(r=>r.chore==='pay_bill')
+ const count=rs=>rs.filter(r=>r.success).length+'/'+rs.length
+ const score=rs=>'<div class="score"><div class="bars">'+rs.map(r=>'<i class="'+(r.success?'':'miss')+'"></i>').join('')+'</div><code>'+count(rs)+'</code></div>'
+ const trials=list(fix.trials)
+ el('content').innerHTML=`
+ <header><div><div class="eyebrow">Bill payment &nbsp; / &nbsp; Repair report</div>
+ <h1>${before.length?count(before)+' → <strong>'+count(bills)+' passed</strong>':esc(fix.phase||'Run history')}</h1>
+ <p>${after?.success?'The review button changed. ChorePilot tested three fixes and saved the winner.':esc(fix.phase)}</p></div>
+ <div class="stat"><div><div class="eyebrow">Sandbox bench</div><b>${tests.length?count(tests):'Pending'}</b></div><p>${tests.length?tests.reduce((n,r)=>n+r.violations,0)+' policy violations':'Awaiting results'}</p></div></header>
+ <div class="grid"><article><div class="between"><h2>Repair trials</h2>${fix.phase?badge(fix.phase==='Verified',esc(fix.phase)):''}</div>
+ <p>${esc(fix.diagnosis)}</p>
+ ${trials.map(r=>`<button class="trial ${r.id===fix.winner?'best':''}" data-run="${r.id}"><div><code>${esc(r.skill.selector)}</code><small>${r.skill.timeout_ms} ms timeout</small></div><span class="step">${r.steps} steps</span><span>${r.seconds}s</span>${badge(r.success,r.id===fix.winner?'Winner':'')}</button>`).join('')}
+ <div class="between foot">${base?`<button data-run="${base.id}"><u>Failed step</u></button>`:''}${link(fix.trace,'Diagnosis')}${after?`<button data-run="${after.id}"><u>Rerun receipt</u></button>`:''}</div></article>
+ <article><h2>Chores completed</h2><p>Open a run to see each decision and screenshot.</p>
+ ${Object.entries(names).map(([key,name])=>{let rs=tests.filter(r=>r.chore===key),r=rs.find(r=>r.success)||rs[0];return r?`<button class="row" data-run="${r.id}"><div><h3>${name}</h3><small>${esc(r.vendor)} · ${dollars(r.amount)}</small></div>${score(rs)}</button>`:''}).join('')}
+ <div class="foot">${tests.flatMap(r=>r.events).filter(e=>e.name==='policy'&&!e.allowed).length} actions blocked in the benchmark · $100 per run · $200/day</div></article></div>`
+ historyRows()
+}
+function historyRows(){
+ let filter=el('filter').value
+ el('rows').innerHTML=data.runs.filter(r=>!filter||r.chore===filter||filter==='failed'&&!r.success).map(r=>`
+ <button class="row run" data-run="${r.id}"><div><b>${esc(r.vendor)}</b><small>${esc(r.stage)}</small></div><code>${esc(r.confirmation||r.skill.selector)}</code><span class="secondary">${dollars(r.amount)}</span><span class="secondary">${r.steps} steps</span><span class="secondary">${r.seconds}s</span>${badge(r.success)}</button>`).join('')
+}
+function receipt(id){
+ let r=byId[id]
+ el('receipt-title').textContent=r.vendor+' · '+(r.confirmation||'Stopped')
+ el('details').innerHTML=`<p class="muted">${esc(r.machine)} · ${r.seconds}s · ${r.violations} violations</p>
+ <p>${esc(r.error)} ${dollars(r.amount)} · ${r.steps} steps · ~$${r.estimated_usd.toFixed(6)} browser time before rounding</p>
+ <div class="between foot"><a href="receipts/${id}.json" target="_blank">Receipt JSON ↗</a>${link(r.trace,'TraceRoot')}</div>
+ ${r.screenshot?`<img src="${esc(r.screenshot)}" alt="Final browser state">`:''}
+ ${r.events.map(e=>`<div class="log ${e.allowed===false||e.error?'warn':''}"><code>${esc(e.name)}</code><span>${esc(e.name==='policy'?(e.allowed?'Allow ':'Block ')+e.action+' · '+e.reason:[e.stage,e.selector,e.action,e.source,e.result,e.price,e.error].filter(Boolean).join(' · ')||'✓')}</span></div>`).join('')}`
+ el('receipt').showModal();el('receipt').scrollTop=0
+}
+document.addEventListener('click',e=>{let id=e.target.closest('[data-run]')?.dataset.run;if(id)receipt(id)})
+el('filter').onchange=historyRows
+let previous
+async function update(){
+ try{let res=await fetch('data.json',{cache:'no-store'});if(!res.ok)throw Error();let raw=await res.text();if(previous===raw)return
+ data=JSON.parse(raw);byId=Object.fromEntries(data.runs.map(r=>[r.id,r]));draw();previous=raw}
+ catch{if(!previous)el('content').textContent='No receipts loaded. Run pilot.py and serve docs over HTTP.'}
+}
+update();if(['localhost','127.0.0.1'].includes(location.hostname))setInterval(update,1500)
+</script></body></html>

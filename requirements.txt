@@ -1,0 +1,3 @@
+traceroot==0.5.2
+playwright
+python-dotenv
