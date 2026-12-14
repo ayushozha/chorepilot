@@ -1,0 +1,121 @@
+1
+00:00:00,872 --> 00:00:03,232
+Sixty-four dollars and twenty-eight cents.
+
+2
+00:00:03,592 --> 00:00:05,472
+That’s all I asked my agent to pay.
+
+3
+00:00:06,928 --> 00:00:08,808
+Then one button changed.
+
+4
+00:00:12,390 --> 00:00:14,350
+TraceRoot shows us why.
+
+5
+00:00:14,710 --> 00:00:16,110
+It looked for Continue.
+
+6
+00:00:16,470 --> 00:00:18,110
+The page said Review.
+
+7
+00:00:18,390 --> 00:00:19,550
+What can it change?
+
+8
+00:00:20,205 --> 00:00:22,485
+Codex proposes three fixes.
+
+9
+00:00:22,925 --> 00:00:24,805
+Smol Machines forks the worker.
+
+10
+00:00:25,165 --> 00:00:27,765
+Three Notte browsers run side by side.
+
+11
+00:00:28,534 --> 00:00:30,334
+Waiting longer fails.
+
+12
+00:00:30,614 --> 00:00:31,934
+Two get through.
+
+13
+00:00:32,294 --> 00:00:35,134
+The quicker one wins by less than half a
+second.
+
+14
+00:00:36,388 --> 00:00:38,508
+It can change the way it finds a button.
+
+15
+00:00:38,868 --> 00:00:41,308
+The vendor, the amount, the limits?
+
+16
+00:00:41,668 --> 00:00:42,668
+Locked.
+
+17
+00:00:43,723 --> 00:00:46,003
+Notte fills the test card from its vault.
+
+18
+00:00:46,283 --> 00:00:47,523
+The receipt arrives.
+
+19
+00:00:47,803 --> 00:00:50,003
+Only then is the fix saved.
+
+20
+00:00:51,510 --> 00:00:52,910
+Freeze my membership?
+
+21
+00:00:54,260 --> 00:00:55,260
+Half price?
+
+22
+00:00:56,306 --> 00:00:57,706
+I asked to cancel.
+
+23
+00:00:59,297 --> 00:01:00,777
+Charged after cancellation?
+
+24
+00:01:01,057 --> 00:01:04,377
+It files the dispute with my original
+confirmation attached.
+
+25
+00:01:06,536 --> 00:01:09,456
+Every click leaves a trail I can check.
+
+26
+00:01:11,320 --> 00:01:12,320
+Same bill.
+
+27
+00:01:12,440 --> 00:01:14,720
+Five misses become five passes.
+
+28
+00:01:15,000 --> 00:01:16,720
+Fifteen sandbox chores.
+
+29
+00:01:17,080 --> 00:01:18,800
+Zero policy violations.
+
+30
+00:01:20,535 --> 00:01:21,535
+ChorePilot.

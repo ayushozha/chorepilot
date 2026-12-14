@@ -2,7 +2,9 @@
 
 **A personal agent that does your chores and fixes itself.** It pays a test electricity bill, cancels a gym membership and disputes a charge after cancellation. When a review button changes, ChorePilot reads its failure trace, races three fixes and saves the winner only after a clean rerun.
 
-[Watch the 86-second demo](https://youtu.be/ORdAyAH9eHc) · [Inspect the runs and receipts](https://ayushozha.github.io/chorepilot/) · [One-minute pitch](PITCH.md)
+[Watch the 84-second film](https://youtu.be/p-ZeQFNl2zw) · [Inspect the runs and receipts](https://ayushozha.github.io/chorepilot/) · [One-minute pitch](PITCH.md)
+
+[![ChorePilot — The Relay. Watch the 84-second film.](film/cover.jpg)](https://youtu.be/p-ZeQFNl2zw)
 
 ## What ran on December 13, 2026
 
@@ -81,4 +83,8 @@ git -C private/bench checkout 9a4d60c39bae234280f40799a449451e3b5406f9
 uv run --script bayline.py
 ```
 
-19 offline tests passed. The separate live smoke test verified four distinct traces across the parent and three forked machines. The demo combines seven Notte session recordings, TraceRoot API readbacks and dashboard capture with ElevenLabs narration. Inspired by the [organizers' starter](https://github.com/nottelabs/hackathon-boilerplate). Bayline materials are used under the [MIT license](BAYLINE-LICENSE).
+19 offline tests passed. The separate live smoke test verified four distinct traces across the parent and three forked machines.
+
+[The Relay](film/README.md) combines seven recorded Notte sessions, TraceRoot data and a dashboard capture with code-rendered scenes, an original score and ElevenLabs narration. The card and letter illustrate sandbox fixtures. [English subtitles](film/ChorePilot.en.srt) · [Directing prompt](film/PROMPT.md)
+
+Inspired by the [organizers' starter](https://github.com/nottelabs/hackathon-boilerplate). Bayline materials are used under the [MIT license](BAYLINE-LICENSE).
